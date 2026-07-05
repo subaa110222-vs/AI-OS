@@ -1,0 +1,175 @@
+{
+  "users": [
+    {
+      "email": "suba212007@gmail.com",
+      "passwordHash": "c3804ea8c0d2608ff75c4a283b497585:02103a93a720d91f1118691b0f5ae48c196c51d5f12f060d56acf176f9c04265c3c85fbad000beeec964d211c61996828658ae76a1eeb65b6a8fe89a92b165da",
+      "id": "730bd145-58ce-4922-a4c2-8a0d7c28c22a",
+      "createdAt": "2026-07-04T13:58:01.561Z"
+    },
+    {
+      "email": "suba110222@gmail.com",
+      "passwordHash": "60b8e4eb00a8e32e39f26b8de7a7ef34:ba95e41464fbd6394fffa0cb4d20784f0a3c213a913f0f5491550711f0b20dc20cb3925e8a097b7391390966e06cbe4c17c6f4013c907dadc0509ecffa7a4bdb",
+      "id": "089f8f15-6c2d-42a9-b728-117262f66da2",
+      "createdAt": "2026-07-05T06:13:06.471Z"
+    },
+    {
+      "email": "hittest@gmail.com",
+      "passwordHash": "4d3d9192f93e58b78786e7ae8856819e:1b4e24be4c7f836ee40c73064bc600fa26652fb1d594d74033fe10c0781f56f2b5ca90d84b4c750243b2f85ee14dc607c41a2fb73a9736e0a6b523bb6ae113e0",
+      "id": "ec7b53c8-b432-4b5b-8698-09338449495f",
+      "createdAt": "2026-07-05T06:36:34.704Z"
+    }
+  ],
+  "profiles": [
+    {
+      "onboardingCompleted": true,
+      "onboardingVersion": "0.1",
+      "goalStage": "Dream",
+      "personal": {
+        "name": "subashini V",
+        "country": "INDIA",
+        "timezone": "UTC"
+      },
+      "education": {
+        "school": "SKCET",
+        "degree": "CSE",
+        "currentYear": "Freshman"
+      },
+      "career": {
+        "dreamUniversity": "NEW YORK UNIVERSITY",
+        "dreamCompany": "GOOGLE",
+        "longTermGoal": "CEO",
+        "desiredCareer": "PRODUCT DEVELOPER"
+      },
+      "skills": {
+        "languages": [
+          "NO SKILLS"
+        ],
+        "technical": [
+          "NO"
+        ],
+        "soft": [
+          "NO"
+        ]
+      },
+      "interests": [
+        "AI",
+        "Startups",
+        "Healthcare"
+      ],
+      "learningStyle": {
+        "studyHours": "4",
+        "workingHours": "Night Owl (Late Work)"
+      },
+      "challenges": {
+        "biggestWeakness": "PROCASTINATION",
+        "biggestFear": "NO CODING KNOWLEDGE",
+        "biggestChallenge": "I DONT KNOW WHAT TO DO"
+      },
+      "reflection": {
+        "whyDream": "BECAUSE I WANT TO BE RICH",
+        "whatMotivates": "TO BE RICH",
+        "whatProudOf": "NO ACHIEVEMENT",
+        "whatHoldsBack": "PROCRASTINATION",
+        "desiredLife": "I WANT TO BE SO RICH"
+      },
+      "id": "c5774acc-3a65-4d43-8c91-10dce82d35ef",
+      "userId": "730bd145-58ce-4922-a4c2-8a0d7c28c22a",
+      "updatedAt": "2026-07-04T14:03:00.909Z"
+    },
+    {
+      "onboardingCompleted": false,
+      "onboardingVersion": "0.1",
+      "goalStage": "Dream",
+      "personal": {
+        "name": "subaa",
+        "country": "",
+        "timezone": ""
+      },
+      "education": {
+        "school": "",
+        "degree": "",
+        "currentYear": ""
+      },
+      "career": {
+        "dreamUniversity": "",
+        "dreamCompany": "",
+        "longTermGoal": "",
+        "desiredCareer": ""
+      },
+      "skills": {
+        "languages": [],
+        "technical": [],
+        "soft": []
+      },
+      "interests": [],
+      "learningStyle": {
+        "studyHours": "",
+        "workingHours": ""
+      },
+      "challenges": {
+        "biggestWeakness": "",
+        "biggestFear": "",
+        "biggestChallenge": ""
+      },
+      "reflection": {
+        "whyDream": "",
+        "whatMotivates": "",
+        "whatProudOf": "",
+        "whatHoldsBack": "",
+        "desiredLife": ""
+      },
+      "id": "a2d9e015-8dd3-4d68-a92e-902970f154c7",
+      "userId": "089f8f15-6c2d-42a9-b728-117262f66da2",
+      "updatedAt": "2026-07-05T06:13:06.488Z"
+    },
+    {
+      "onboardingCompleted": false,
+      "onboardingVersion": "0.1",
+      "goalStage": "Dream",
+      "personal": {
+        "name": "hittesh",
+        "country": "",
+        "timezone": ""
+      },
+      "education": {
+        "school": "",
+        "degree": "",
+        "currentYear": ""
+      },
+      "career": {
+        "dreamUniversity": "",
+        "dreamCompany": "",
+        "longTermGoal": "",
+        "desiredCareer": ""
+      },
+      "skills": {
+        "languages": [],
+        "technical": [],
+        "soft": []
+      },
+      "interests": [],
+      "learningStyle": {
+        "studyHours": "",
+        "workingHours": ""
+      },
+      "challenges": {
+        "biggestWeakness": "",
+        "biggestFear": "",
+        "biggestChallenge": ""
+      },
+      "reflection": {
+        "whyDream": "",
+        "whatMotivates": "",
+        "whatProudOf": "",
+        "whatHoldsBack": "",
+        "desiredLife": ""
+      },
+      "id": "0df6bb54-b2f3-4dee-a631-b1fcc3c874e1",
+      "userId": "ec7b53c8-b432-4b5b-8698-09338449495f",
+      "updatedAt": "2026-07-05T06:36:34.711Z"
+    }
+  ],
+  "chats": [],
+  "messages": [],
+  "memories": []
+}

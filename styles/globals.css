@@ -1,0 +1,100 @@
+:root {
+  /* Off-White / Soft Lavender Premium SaaS Design Tokens */
+  --bg-primary: #fbfbfc;
+  --bg-secondary: #f3f3f9;
+  --bg-card: rgba(255, 255, 255, 0.90);
+  
+  --fg-primary: #12121c;
+  --fg-secondary: #656578;
+  
+  /* Primary Soft Purples */
+  --primary-lavender: #8b5cf6;
+  --primary-purple: #6d28d9;
+  --primary-lilac: #d8b4fe;
+  
+  /* Secondary Pastels */
+  --secondary-blue: #bae6fd;
+  --secondary-cyan: #cffafe;
+  --secondary-mint: #ccfbf1;
+  
+  /* Accents & Fallback Compatibility */
+  --accent-peach: #ffedd5;
+  --accent-pink: #fce7f3;
+  --accent-neon: #7c3aed; /* Replaces Neon Green with Elegant Royal Purple */
+  --accent-cyan: #2563eb; /* Replaces Neon Cyan with Royal Blue */
+  --accent-green: #059669; /* Replaces Neon Green with Emerald */
+  --accent-error: #dc2626;
+  
+  /* Borders and Modern Soft SaaS Drop Shadows */
+  --border-brutal: 1px solid rgba(109, 40, 217, 0.08);
+  --border-color: rgba(109, 40, 217, 0.08);
+  --shadow-brutal: 0 10px 30px -5px rgba(109, 40, 217, 0.06), 0 4px 12px -2px rgba(109, 40, 217, 0.03);
+  
+  /* Fonts */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Transitions */
+  --transition-fast: 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Global resets and layout rules */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-primary);
+  color: var(--fg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Spinner */
+.brutal-spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(109, 40, 217, 0.1);
+  border-radius: 50%;
+  border-top-color: var(--accent-neon);
+  animation: brutal-spin 0.8s ease-in-out infinite;
+}
+
+@keyframes brutal-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Badge styles */
+.brutalist-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  border: var(--border-brutal);
+}
+
+/* Premium Form Elements */
+.brutal-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(109, 40, 217, 0.15);
+  background-color: #ffffff;
+  color: var(--fg-primary);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 4px rgba(109, 40, 217, 0.02);
+}
+
+.brutal-input:focus {
+  border-color: var(--primary-lavender);
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.12);
+}
